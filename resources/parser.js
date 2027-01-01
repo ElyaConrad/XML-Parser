@@ -72,7 +72,7 @@ function getAttributes(begin) {
 }
 function getTagBegin(index, context) {
   var begin = {
-    start: context.regexIndexOf(regExsTag('([a-z]|[A-Z]|[0-9]|\\?){1,}'), index)
+    start: context.regexIndexOf(regExsTag('([a-z]|[A-Z]|[0-9]|_|\\?){1,}'), index)
   };
   begin.end = context.indexOf(">", begin.start);
   begin.inner = context.substring(begin.start, begin.end + 1);
